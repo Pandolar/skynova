@@ -340,7 +340,7 @@ function App() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="border-white/25 bg-white/5 text-white hover:bg-white/10 hover:text-white"
+                  className="hero-secondary-button border-white/30 bg-white/10 text-sky-50 hover:bg-white/16 hover:text-white"
                 >
                   <a href="#ai-agents">
                     Explore AI Solutions
