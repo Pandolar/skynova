@@ -17,7 +17,6 @@ import {
   Phone,
   Rocket,
   ShieldCheck,
-  Sparkles,
   Workflow,
 } from 'lucide-react'
 
@@ -275,17 +274,9 @@ function App() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="sticky top-0 z-50 border-b border-border/80 bg-background/95 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#home" className="flex items-center gap-3">
-            <span className="brand-mark flex h-10 w-10 items-center justify-center rounded-md bg-primary text-primary-foreground">
-              <Sparkles className="h-5 w-5" />
-            </span>
-            <span className="leading-tight">
-              <span className="brand-name block text-sm font-bold tracking-normal">
-                Sky Nova
-              </span>
-              <span className="block text-xs text-muted-foreground">
-                Technologies PTY LTD
-              </span>
+          <a href="#home" className="flex items-center">
+            <span className="brand-name block text-lg font-extrabold tracking-normal">
+              Sky Nova
             </span>
           </a>
 
@@ -340,7 +331,7 @@ function App() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="hero-secondary-button border-white/30 bg-white/10 text-sky-50 hover:bg-white/16 hover:text-white"
+                  className="hero-secondary-button border-white/30 bg-white/10 text-white hover:bg-white/16 hover:text-white"
                 >
                   <a href="#ai-agents">
                     Explore AI Solutions

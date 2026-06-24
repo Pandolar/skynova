@@ -70,38 +70,6 @@ textarea {
   box-shadow: 0 12px 28px rgba(14, 165, 233, 0.28);
 }
 
-.brand-mark {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.8), transparent 0.42rem),
-    linear-gradient(135deg, hsl(213 92% 44%), hsl(190 92% 48%) 52%, hsl(168 76% 45%));
-  box-shadow:
-    0 10px 24px rgba(14, 165, 233, 0.26),
-    inset 0 1px 0 rgba(255, 255, 255, 0.42);
-}
-
-.brand-mark::after {
-  position: absolute;
-  inset: -45% auto -45% -70%;
-  width: 55%;
-  content: '';
-  transform: rotate(18deg);
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.82),
-    transparent
-  );
-  animation: brand-sweep 4.8s ease-in-out infinite;
-}
-
-.brand-mark svg {
-  position: relative;
-  z-index: 1;
-  filter: drop-shadow(0 1px 4px rgba(255, 255, 255, 0.38));
-}
-
 .brand-name {
   position: relative;
   width: fit-content;
@@ -112,7 +80,8 @@ textarea {
   background-position: 0 0, -70% 0;
   background-clip: text;
   color: transparent;
-  text-shadow: 0 12px 34px rgba(14, 165, 233, 0.18);
+  line-height: 1;
+  text-shadow: 0 12px 34px rgba(14, 165, 233, 0.2);
   animation: text-sweep 5.4s ease-in-out infinite;
 }
 
@@ -129,18 +98,6 @@ textarea {
     0 16px 36px rgba(14, 165, 233, 0.22);
 }
 
-@keyframes brand-sweep {
-  0%,
-  58% {
-    left: -72%;
-  }
-
-  78%,
-  100% {
-    left: 128%;
-  }
-}
-
 @keyframes text-sweep {
   0%,
   54% {
@@ -154,7 +111,6 @@ textarea {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .brand-mark::after,
   .brand-name {
     animation: none;
   }
